@@ -13,7 +13,5 @@
 
 **Portal**
 [watanabe3tipapa.github.io](https://watanabe3tipapa.github.io/)
-<iframe src="https://watanabe3tipapa.github.io/" width="560" height="315" frameborder="0" allowfullscreen></iframe>
-
 ---
 
